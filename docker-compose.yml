@@ -41,7 +41,7 @@ services:
       context: .
       dockerfile: apps/admin-web/Dockerfile
       args:
-        VITE_API_URL: https://api.zipmart.duforge.tech
+        VITE_API_URL: https://api-zipmart.duforge.tech
     container_name: zipmart-admin
     restart: unless-stopped
     networks: [zipmart]
@@ -54,7 +54,7 @@ services:
       context: .
       dockerfile: apps/customer-web/Dockerfile
       args:
-        VITE_API_URL: https://api.zipmart.duforge.tech
+        VITE_API_URL: https://api-zipmart.duforge.tech
     container_name: zipmart-customer
     restart: unless-stopped
     networks: [zipmart]
@@ -67,7 +67,7 @@ services:
       context: .
       dockerfile: apps/shop-web/Dockerfile
       args:
-        VITE_API_URL: https://api.zipmart.duforge.tech
+        VITE_API_URL: https://api-zipmart.duforge.tech
     container_name: zipmart-shop
     restart: unless-stopped
     networks: [zipmart]
@@ -80,7 +80,7 @@ services:
       context: .
       dockerfile: apps/delivery-web/Dockerfile
       args:
-        VITE_API_URL: https://api.zipmart.duforge.tech
+        VITE_API_URL: https://api-zipmart.duforge.tech
     container_name: zipmart-delivery
     restart: unless-stopped
     networks: [zipmart]
